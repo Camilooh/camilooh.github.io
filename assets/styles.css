@@ -198,7 +198,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .documento h1 { font-size: clamp(34px, 5vw, 48px); }
 .documento h2 { font-size: 24px; margin-top: 24px; }
 .documento p, .documento li { color: #2C3238; }
-.documento ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
+.documento ul, .documento ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
 .documento mark { background: var(--amarillo); padding: 0 4px; border-radius: 4px; }
 .nota { background: var(--blanco); border: 1px solid var(--linea); border-radius: 12px; padding: 16px 18px; font-size: 15px; }
 
